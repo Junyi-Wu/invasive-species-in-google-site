@@ -1,46 +1,46 @@
-﻿id,taxon_group,vernacular_name,vernacular_url,scientific_name,first_record_year,distribution,control_level,taxon_group_en
-1,鳥類,埃及聖䴉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Threskiornis-aethiopicus,Threskiornis aethiopicus,1980,高雄、屏東,緊急對策,birds
-2,爬行類,綠鬣蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Iguana-iguana,Iguana iguana,2015,新北、臺中、彰化、南投、嘉義、臺南、高雄、屏東、臺東,緊急對策,reptiles
-3,爬行類,沙氏變色蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Anolis-sagrei,Anolis sagrei,2013,嘉義縣、花蓮縣、新竹市,緊急對策,reptiles
-4,爬行類,綠水龍,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Physignathus-cocincinus,Physignathus cocincinus,2010,新北市、新竹市,緊急對策,reptiles
-5,兩棲類,海蟾蜍,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Rhinella-marina,Rhinella marina,2019,南投縣,緊急對策,amphibians
-6,兩棲類,斑腿樹蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Polypedates-megacephalus,Polypedates megacephalus,2010,全臺、金門、馬祖,重點對策 (全臺本島)/緊急對策 (離島馬祖),amphibians
-7,哺乳類,浣熊,https://sites.google.com/view/tw-invasive-db/invasive_info/mammals/Procyon-lotor,Procyon lotor,,台北、新北、台中、嘉義、雲林、花蓮、金門,緊急對策,mammals
-8,哺乳類,緬甸小鼠,https://sites.google.com/view/tw-invasive-db/invasive_info/mammals/Rattus-exulans,Rattus exulans,2002,花蓮縣,緊急對策,mammals
-9,鳥類,斑馬鳩,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Geopelia-striata,Geopelia striata,,南投、臺南、高雄、屏東,緊急對策,birds
-10,鳥類,白腰鵲鴝,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Copsychus-malabaricus,Copsychus malabaricus,2005,全臺,重點對策,birds
-11,鳥類,紅嘴藍鵲,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Urocissa-erythroryncha,Urocissa erythroryncha,,,其他綜合對策,birds
-12,鳥類,黑頭織雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ploceus-cucullatus,Ploceus cucullatus,,新竹、苗栗、台中、台南,緊急對策,birds
-13,鳥類,葡萄胸椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-burmannicus,Acridotheres burmannicus,,高雄、屏東,緊急對策,birds
-14,鳥類,亞洲輝椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Aplonis-panayensis,Aplonis panayensis,,全臺,重點對策,birds
-15,鳥類,針尾維達鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Vidua-macroura,Vidua macroura,,,高入侵風險之未入侵外來種,birds
-16,鳥類,白鷴,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Lophura-nycthemera,Lophura nycthemera,,,高入侵風險之未入侵外來種,birds
-17,鳥類,灰喜鵲,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Cyanopica-cyanus,Cyanopica cyanus,,台南、台中,緊急對策,birds
-18,鳥類,大陸畫眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Garrulax-canorus,Garrulax canorus,,全臺,重點對策,birds
-19,鳥類,黑喉噪眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ianthocincla-chinensis,Ianthocincla chinensis,,基隆、臺北、新北、 桃園、宜蘭、新竹、苗栗、臺中、南投、彰化,重點對策,birds
-20,鳥類,白尾八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-javanicus,Acridotheres javanicus,,全臺、澎湖、馬祖、金門、小琉球、綠島、蘭嶼,重點對策(臺灣本島) 緊急對策(離島),birds
-21,鳥類,林八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-fuscus,Acridotheres fuscus,,高雄、台北,重點對策,birds
-22,鳥類,家八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-tristis,Acridotheres tristis,,全臺,重點對策(臺灣本島) 緊急對策(離島),birds
-23,鳥類,泰國八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-grandis,Acridotheres grandis,,全臺,其他綜合對策,birds
-24,鳥類,紅耳鵯,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Pycnonotus-jocosus,Pycnonotus jocosus,,高雄,緊急對策,birds
-25,鳥類,葵花鳳頭鸚鵡,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Cacatua-galerita,Cacatua galerita,,嘉義,緊急對策,birds
-26,鳥類,紅領綠鸚鵡,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Psittacula-krameri,Psittacula krameri,,全臺,緊急對策,birds
-27,鳥類,白頰噪眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ianthocincla-sannio,Ianthocincla sannio,,雲林、台南,緊急對策,birds
-28,鳥類,橫斑梅花雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Estrilda-astrild,Estrilda astrild,,雲林、台南,緊急對策,birds
-29,鳥類,藍孔雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Pavo-cristatus,Pavo cristatus,,金門,高入侵風險之未入侵外來種(臺灣本島)、緊急對策(離島金門),birds
-30,鳥類,鵲鴝,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Copsychus-saularis,Copsychus saularis,,全臺、澎湖,重點對策,birds
-31,鳥類,白喉文鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Euodice-malabarica,Euodice malabarica,,全臺,重點對策,birds
-32,鳥類,栗尾椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Sturnia-malabarica,Sturnia malabarica,,全臺,重點對策,birds
-33,爬行類,多線南蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Eutropis-multifasciata,Eutropis multifasciata,,台中市、彰化縣、雲林縣、嘉義縣、台南縣、高雄市、屏東縣、台東縣、小琉球、綠島、蘭嶼,重點對策 (臺灣本島)、緊急對策 (綠島、蘭嶼),reptiles
-34,爬行類,大守宮,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Gekko-gecko,Gekko gecko,,高雄市、屏東縣、台中市,緊急對策,reptiles
-35,爬行類,脊斑守宮,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Gekko-monarchus,Gekko monarchus,,高雄市、台南縣、嘉義縣、屏東縣、南投縣、宜蘭縣、花蓮縣、台東縣,緊急對策,reptiles
-36,爬行類,真鱷龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Macrochelys-temminckii,Macrochelys temminckii,,,低入侵風險之未入侵外來種,reptiles
-37,爬行類,擬鱷龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Chelydra-serpentina,Chelydra serpentina,,,低入侵風險之未入侵外來種,reptiles
-38,爬行類,佛羅里達紅肚龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Pseudemys-nelsoni,Pseudemys nelsoni,,,低入侵風險之未入侵外來種,reptiles
-39,爬行類,甜甜圈龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Pseudemys-concinna,Pseudemys concinna,,,高入侵風險之未入侵外來種,reptiles
-40,爬行類,巴西龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Trachemys-scripta-elegans,Trachemys scripta elegans,,全臺,重點對策 (臺灣本島)、 緊急對策 (離島金門),reptiles
-41,爬行類,白枕白環蛇,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Lycodon-capucinus,Lycodon capucinus,,屏東縣,重點對策,reptiles
-42,兩棲類,老爺樹蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Litoria-caerulea,Litoria caerulea,,,高入侵風險之未入侵外來種,amphibians
-43,兩棲類,亞洲錦蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Kaloula-pulchra,Kaloula pulchra,2005,台東縣、屏東縣、高雄市、台南市、嘉義縣、雲林縣、台中市、苗栗縣、台北市、新北市、小琉球,重點對策 (臺灣本島)、緊急對策 (離島小琉球),amphibians
-44,兩棲類,溫室蟾,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Eleutherodactylus-planirostris,Eleutherodactylus planirostris,2021,桃園市、高雄市,重點對策,amphibians
-45,其他動物,黃狂蟻,https://sites.google.com/view/tw-invasive-db/invasive_info/others/Anoplolepis-gracilipes,Anoplolepis gracilipes,,,,others
+﻿id,taxon_group,vernacular_name,vernacular_url,scientific_name,first_record_year,distribution,control_level,taxon_group_en,hazardPotential,managementResponse,dataCompleteness
+1,鳥類,埃及聖䴉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Threskiornis-aethiopicus,Threskiornis aethiopicus,1980,高雄、屏東,緊急對策,birds,68.75（高危害）,10/10,9/10
+2,爬行類,綠鬣蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Iguana-iguana,Iguana iguana,2015,新北、臺中、彰化、南投、嘉義、臺南、高雄、屏東、臺東,緊急對策,reptiles,69.79（高危害）,8/10,7/10
+3,爬行類,沙氏變色蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Anolis-sagrei,Anolis sagrei,2013,嘉義縣、花蓮縣、新竹市,緊急對策,reptiles,75.00（高危害）,7/10,6/10
+4,爬行類,綠水龍,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Physignathus-cocincinus,Physignathus cocincinus,2010,新北市、新竹市,緊急對策,reptiles,,,
+5,兩棲類,海蟾蜍,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Rhinella-marina,Rhinella marina,2019,南投縣,緊急對策,amphibians,50.00（中危害）,10/10,9/10
+6,兩棲類,斑腿樹蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Polypedates-megacephalus,Polypedates megacephalus,2010,全臺、金門、馬祖,重點對策 (全臺本島)/緊急對策 (離島馬祖),amphibians,75.00（高危害）,10/10,9/10
+7,哺乳類,浣熊,https://sites.google.com/view/tw-invasive-db/invasive_info/mammals/Procyon-lotor,Procyon lotor,,台北、新北、台中、嘉義、雲林、花蓮、金門,緊急對策,mammals,67.71（高危害）,2/10,2/10
+8,哺乳類,緬甸小鼠,https://sites.google.com/view/tw-invasive-db/invasive_info/mammals/Rattus-exulans,Rattus exulans,2002,花蓮縣,緊急對策,mammals,,,
+9,鳥類,斑馬鳩,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Geopelia-striata,Geopelia striata,,南投、臺南、高雄、屏東,緊急對策,birds,,,
+10,鳥類,白腰鵲鴝,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Copsychus-malabaricus,Copsychus malabaricus,2005,全臺,重點對策,birds,88.54（高危害）,6/10,10/10
+11,鳥類,紅嘴藍鵲,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Urocissa-erythroryncha,Urocissa erythroryncha,,,其他綜合對策,birds,,,
+12,鳥類,黑頭織雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ploceus-cucullatus,Ploceus cucullatus,,新竹、苗栗、台中、台南,緊急對策,birds,,,
+13,鳥類,葡萄胸椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-burmannicus,Acridotheres burmannicus,,高雄、屏東,緊急對策,birds,,,
+14,鳥類,亞洲輝椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Aplonis-panayensis,Aplonis panayensis,,全臺,重點對策,birds,,,
+15,鳥類,針尾維達鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Vidua-macroura,Vidua macroura,,,高入侵風險之未入侵外來種,birds,,,
+16,鳥類,白鷴,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Lophura-nycthemera,Lophura nycthemera,,,高入侵風險之未入侵外來種,birds,,,
+17,鳥類,灰喜鵲,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Cyanopica-cyanus,Cyanopica cyanus,,台南、台中,緊急對策,birds,,,
+18,鳥類,大陸畫眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Garrulax-canorus,Garrulax canorus,,全臺,重點對策,birds,,,
+19,鳥類,黑喉噪眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ianthocincla-chinensis,Ianthocincla chinensis,,基隆、臺北、新北、 桃園、宜蘭、新竹、苗栗、臺中、南投、彰化,重點對策,birds,,,
+20,鳥類,白尾八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-javanicus,Acridotheres javanicus,,全臺、澎湖、馬祖、金門、小琉球、綠島、蘭嶼,重點對策(臺灣本島) 緊急對策(離島),birds,,,
+21,鳥類,林八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-fuscus,Acridotheres fuscus,,高雄、台北,重點對策,birds,,,
+22,鳥類,家八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-tristis,Acridotheres tristis,,全臺,重點對策(臺灣本島) 緊急對策(離島),birds,88.54（高危害）,6/10,9/10
+23,鳥類,泰國八哥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Acridotheres-grandis,Acridotheres grandis,,全臺,其他綜合對策,birds,,,
+24,鳥類,紅耳鵯,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Pycnonotus-jocosus,Pycnonotus jocosus,,高雄,緊急對策,birds,,,
+25,鳥類,葵花鳳頭鸚鵡,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Cacatua-galerita,Cacatua galerita,,嘉義,緊急對策,birds,,,
+26,鳥類,紅領綠鸚鵡,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Psittacula-krameri,Psittacula krameri,,全臺,緊急對策,birds,,,
+27,鳥類,白頰噪眉,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Ianthocincla-sannio,Ianthocincla sannio,,雲林、台南,緊急對策,birds,,,
+28,鳥類,橫斑梅花雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Estrilda-astrild,Estrilda astrild,,雲林、台南,緊急對策,birds,,,
+29,鳥類,藍孔雀,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Pavo-cristatus,Pavo cristatus,,金門,高入侵風險之未入侵外來種(臺灣本島)、緊急對策(離島金門),birds,,,
+30,鳥類,鵲鴝,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Copsychus-saularis,Copsychus saularis,,全臺、澎湖,重點對策,birds,,,
+31,鳥類,白喉文鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Euodice-malabarica,Euodice malabarica,,全臺,重點對策,birds,,,
+32,鳥類,栗尾椋鳥,https://sites.google.com/view/tw-invasive-db/invasive_info/birds/Sturnia-malabarica,Sturnia malabarica,,全臺,重點對策,birds,,,
+33,爬行類,多線南蜥,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Eutropis-multifasciata,Eutropis multifasciata,,台中市、彰化縣、雲林縣、嘉義縣、台南縣、高雄市、屏東縣、台東縣、小琉球、綠島、蘭嶼,重點對策 (臺灣本島)、緊急對策 (綠島、蘭嶼),reptiles,,,
+34,爬行類,大守宮,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Gekko-gecko,Gekko gecko,,高雄市、屏東縣、台中市,緊急對策,reptiles,,,
+35,爬行類,脊斑守宮,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Gekko-monarchus,Gekko monarchus,,高雄市、台南縣、嘉義縣、屏東縣、南投縣、宜蘭縣、花蓮縣、台東縣,緊急對策,reptiles,,,
+36,爬行類,真鱷龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Macrochelys-temminckii,Macrochelys temminckii,,,低入侵風險之未入侵外來種,reptiles,,,
+37,爬行類,擬鱷龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Chelydra-serpentina,Chelydra serpentina,,,低入侵風險之未入侵外來種,reptiles,,,
+38,爬行類,佛羅里達紅肚龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Pseudemys-nelsoni,Pseudemys nelsoni,,,低入侵風險之未入侵外來種,reptiles,,,
+39,爬行類,甜甜圈龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Pseudemys-concinna,Pseudemys concinna,,,高入侵風險之未入侵外來種,reptiles,,,
+40,爬行類,巴西龜,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Trachemys-scripta-elegans,Trachemys scripta elegans,,全臺,重點對策 (臺灣本島)、 緊急對策 (離島金門),reptiles,86.46（高危害）,5/10,8/10
+41,爬行類,白枕白環蛇,https://sites.google.com/view/tw-invasive-db/invasive_info/reptiles/Lycodon-capucinus,Lycodon capucinus,,屏東縣,重點對策,reptiles,,,
+42,兩棲類,老爺樹蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Litoria-caerulea,Litoria caerulea,,,高入侵風險之未入侵外來種,amphibians,,,
+43,兩棲類,亞洲錦蛙,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Kaloula-pulchra,Kaloula pulchra,2005,台東縣、屏東縣、高雄市、台南市、嘉義縣、雲林縣、台中市、苗栗縣、台北市、新北市、小琉球,重點對策 (臺灣本島)、緊急對策 (離島小琉球),amphibians,,,
+44,兩棲類,溫室蟾,https://sites.google.com/view/tw-invasive-db/invasive_info/amphibians/Eleutherodactylus-planirostris,Eleutherodactylus planirostris,2021,桃園市、高雄市,重點對策,amphibians,,,
+45,其他動物,黃狂蟻,https://sites.google.com/view/tw-invasive-db/invasive_info/others/Anoplolepis-gracilipes,Anoplolepis gracilipes,,,,others,59.38（中危害）,9/10,7/10
